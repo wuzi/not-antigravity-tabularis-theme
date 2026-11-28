@@ -1,0 +1,214 @@
+{
+  "$schema": "https://raw.githubusercontent.com/TabularisDB/tabularis/main/packages/web-ui/src/schemas/theme-definition-v1.json",
+  "schemaVersion": 1,
+  "attribution": "Not Antigravity palette for Tabularis. Licensed under MIT.",
+  "mode": "dark",
+  "typography": {
+    "fontFamily": {
+      "base": [
+        "Inter Variable",
+        "Inter",
+        "ui-sans-serif",
+        "system-ui",
+        "sans-serif"
+      ],
+      "mono": [
+        "ui-monospace",
+        "SF Mono",
+        "JetBrains Mono",
+        "Cascadia Mono",
+        "DejaVu Sans Mono",
+        "Menlo",
+        "Consolas",
+        "monospace"
+      ]
+    }
+  },
+  "layout": {
+    "borderRadius": {
+      "sm": 6,
+      "base": 8,
+      "lg": 12,
+      "xl": 16
+    }
+  },
+  "colors": {
+    "bg": {
+      "base": "#101011",
+      "elevated": "#18181b",
+      "overlay": "#141417",
+      "input": "#17171a",
+      "tooltip": "#1c1c20"
+    },
+    "surface": {
+      "primary": "#151518",
+      "secondary": "#18181b",
+      "tertiary": "#1e1e22",
+      "hover": "#202024",
+      "active": "#1a2232",
+      "disabled": "#18181b"
+    },
+    "text": {
+      "primary": "#e8e8ec",
+      "secondary": "#a0a0aa",
+      "muted": "#8b8b94",
+      "disabled": "#5e5e66",
+      "accent": "#7aa2e3",
+      "inverse": "#101011"
+    },
+    "accent": {
+      "primary": "#5a82c9",
+      "secondary": "#7aa2e3",
+      "success": "#4cc38a",
+      "warning": "#e5a657",
+      "error": "#f0656d",
+      "info": "#9bb7e8"
+    },
+    "border": {
+      "subtle": "#222226",
+      "default": "#26262a",
+      "strong": "#36363d",
+      "focus": "#5a82c9"
+    },
+    "semantic": {
+      "string": "#5ac494",
+      "number": "#e5a657",
+      "boolean": "#b8a6f0",
+      "date": "#6ec5e9",
+      "null": "#787882",
+      "primaryKey": "#e5a657",
+      "foreignKey": "#7aa2e3",
+      "index": "#b8a6f0",
+      "modified": "#7aa2e3",
+      "deleted": "#f0656d",
+      "new": "#5ac494"
+    }
+  },
+  "editor": {
+    "colors": {
+      "editor.background": "#101011",
+      "editor.foreground": "#e8e8ec",
+      "editorCursor.foreground": "#9bb7e8",
+      "editorLineNumber.foreground": "#686870",
+      "editorLineNumber.activeForeground": "#9bb7e8",
+      "editor.selectionBackground": "#1f2e4a",
+      "editor.inactiveSelectionBackground": "#1a2232",
+      "editor.lineHighlightBackground": "#151518",
+      "editorIndentGuide.background1": "#222226",
+      "editorIndentGuide.activeBackground1": "#34343b",
+      "editorWidget.background": "#141417",
+      "editorWidget.border": "#26262a",
+      "editorSuggestWidget.background": "#141417",
+      "editorSuggestWidget.foreground": "#e8e8ec",
+      "editorSuggestWidget.border": "#26262a",
+      "editorSuggestWidget.selectedBackground": "#1a2232",
+      "editorSuggestWidget.highlightForeground": "#9bb7e8",
+      "editorError.foreground": "#f0656d",
+      "editorWarning.foreground": "#e5a657",
+      "editorInfo.foreground": "#7aa2e3",
+      "focusBorder": "#5a82c9"
+    },
+    "rules": [
+      {
+        "token": "comment",
+        "foreground": "#787882",
+        "fontStyle": "italic"
+      },
+      {
+        "token": "comment.sql",
+        "foreground": "#787882",
+        "fontStyle": "italic"
+      },
+      {
+        "token": "keyword",
+        "foreground": "#7aa2e3",
+        "fontStyle": "bold"
+      },
+      {
+        "token": "keyword.sql",
+        "foreground": "#7aa2e3",
+        "fontStyle": "bold"
+      },
+      {
+        "token": "string",
+        "foreground": "#5ac494",
+        "fontStyle": ""
+      },
+      {
+        "token": "string.sql",
+        "foreground": "#5ac494",
+        "fontStyle": ""
+      },
+      {
+        "token": "number",
+        "foreground": "#e5a657",
+        "fontStyle": ""
+      },
+      {
+        "token": "number.sql",
+        "foreground": "#e5a657",
+        "fontStyle": ""
+      },
+      {
+        "token": "operator",
+        "foreground": "#94949e",
+        "fontStyle": ""
+      },
+      {
+        "token": "operator.sql",
+        "foreground": "#94949e",
+        "fontStyle": ""
+      },
+      {
+        "token": "delimiter",
+        "foreground": "#8b8b94",
+        "fontStyle": ""
+      },
+      {
+        "token": "delimiter.sql",
+        "foreground": "#8b8b94",
+        "fontStyle": ""
+      },
+      {
+        "token": "identifier",
+        "foreground": "#e8e8ec",
+        "fontStyle": ""
+      },
+      {
+        "token": "identifier.sql",
+        "foreground": "#e8e8ec",
+        "fontStyle": ""
+      },
+      {
+        "token": "identifier.quote",
+        "foreground": "#9bb7e8",
+        "fontStyle": ""
+      },
+      {
+        "token": "identifier.quote.sql",
+        "foreground": "#9bb7e8",
+        "fontStyle": ""
+      },
+      {
+        "token": "predefined",
+        "foreground": "#b8a6f0",
+        "fontStyle": ""
+      },
+      {
+        "token": "predefined.sql",
+        "foreground": "#b8a6f0",
+        "fontStyle": ""
+      },
+      {
+        "token": "invalid",
+        "foreground": "#f0656d",
+        "fontStyle": "underline"
+      },
+      {
+        "token": "invalid.sql",
+        "foreground": "#f0656d",
+        "fontStyle": "underline"
+      }
+    ]
+  }
+}

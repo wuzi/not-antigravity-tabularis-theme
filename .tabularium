@@ -1,0 +1,37 @@
+{
+  "$schema": "https://registry.tabularis.dev/manifest.schema.json?kind=theme",
+  "id": "not-antigravity-theme",
+  "name": "Not Antigravity",
+  "version": "1.0.0",
+  "kind": "theme",
+  "min_runtime_version": "0.26.0",
+  "theme_schema_version": 1,
+  "description": "Antigravity-inspired obsidian and cool steel-blue theme for Tabularis, with matching dark/light palettes and SQL editor syntax colors.",
+  "license": "MIT",
+  "tags": [
+    "theme",
+    "antigravity",
+    "obsidian",
+    "blue",
+    "minimal",
+    "dark",
+    "light"
+  ],
+  "readme": "README.md",
+  "homepage": "https://github.com/wuzi/not-antigravity-tabularis-theme",
+  "support": {
+    "issues_url": "https://github.com/wuzi/not-antigravity-tabularis-theme/issues"
+  },
+  "theme_variants": [
+    {
+      "id": "dark",
+      "name": "Not Antigravity Dark",
+      "file": "themes/dark.json"
+    },
+    {
+      "id": "light",
+      "name": "Not Antigravity Light",
+      "file": "themes/light.json"
+    }
+  ]
+}
